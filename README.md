@@ -1,23 +1,33 @@
-# Braian Vidal — Software Engineer @ Tramontina · React Native, TypeScript & C#/.NET · Brazil (UTC-3, US-friendly timezone)
+# Braian Vidal
 
-I build mobile apps with React Native and Expo in a production monorepo, and work across the stack with TypeScript and C#/.NET. Open to remote roles with teams in the US and Europe.
+Systems Developer at **Tramontina**, working with **React Native**, **TypeScript**, and **C# / .NET**. Based in Brazil (UTC-3).
 
-## Featured project: [rn-ai-starter](https://github.com/Braian555/rn-ai-starter)
+## What I work on
 
-An Expo + React Native starter with a feature-based architecture, strict TypeScript and CI. **[Live demo: design system gallery (/showcase)](https://braian555.github.io/rn-ai-starter/showcase)**
+- **Mobile (React Native):** developing and maintaining production apps (bare CLI and Expo) with focus on modular feature architecture, typed API boundaries, and accessible UI components.
+- **Backend & Systems (C# / .NET):** building and integrating internal enterprise systems, REST APIs, and data workflows.
+- **Engineering DX & AI Workflows:** designing repeatable CI/CD pipelines, automated testing suites, Architecture Decision Records (ADRs), and structured AI-assisted coding workflows.
 
-- **Accessible design system:** shared `Button`, `TextField` and screen components expose roles, labels and disabled/busy/invalid states on native and web. Tests check WCAG AA contrast (≥ 4.5:1 for text, ≥ 3:1 for input borders) in light and dark themes.
-- **Boundaries enforced by ESLint:** `no-restricted-imports` rules fail CI when code imports another feature's internals instead of its public index, when `src/shared` imports from `src/features`, or when a relative path leaves its feature folder.
-- **98 tests and 7 ADRs:** 98 Jest + React Native Testing Library tests across 23 suites, all passing in CI, and 7 accepted architecture decision records in `docs/adr/`.
+## Featured project
+
+### [rn-ai-starter](https://github.com/Braian555/rn-ai-starter) · [Live Design System Demo](https://braian555.github.io/rn-ai-starter/showcase)
+
+A React Native (Expo) starter template focused on strict architecture, maintainability, and multi-platform consistency (iOS, Android, and Web):
+
+- **Enforced module boundaries:** `no-restricted-imports` ESLint rules prevent `shared` from importing `features` and block cross-feature internal imports in CI.
+- **Accessible Design System:** shared UI primitives with dark/light theming, screen reader roles/labels, and automated WCAG AA contrast checks.
+- **Typed runtime contracts & resilient networking:** Zod schema validation for API responses and environment variables, typed `ApiError` handling with `AbortController` timeouts, and platform-specific storage isolation.
+- **Documented decisions & automated quality gates:** 7 Architecture Decision Records (`docs/adr/`), Jest + React Native Testing Library test suite, CodeQL, secret scanning, and automated web demo deployment via GitHub Actions.
 
 ## Core stack
 
 | Area | Technologies |
-| ---- | ------------ |
-| **Mobile** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-20232A?style=flat-square&logo=expo&logoColor=white) ![NativeWind](https://img.shields.io/badge/NativeWind-20232A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) |
-| **Backend & Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat-square&logo=typescript&logoColor=3178C6) ![C#](https://img.shields.io/badge/C%23-20232A?style=flat-square&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-20232A?style=flat-square&logo=dotnet&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack_Query-20232A?style=flat-square&logo=reactquery&logoColor=FF4154) ![Zustand](https://img.shields.io/badge/Zustand-20232A?style=flat-square) ![Zod](https://img.shields.io/badge/Zod-20232A?style=flat-square&logo=zod&logoColor=3E67B1) |
-| **Engineering & Tooling** | ![Jest](https://img.shields.io/badge/Jest-20232A?style=flat-square&logo=jest&logoColor=C21325) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-20232A?style=flat-square&logo=githubactions&logoColor=2088FF) |
+| --- | --- |
+| **Mobile** | React Native (Bare CLI & Expo), Expo Router, NativeWind, TypeScript |
+| **State & Data** | TanStack Query, Zustand, Zod |
+| **Backend** | C#, .NET, SQL, REST APIs |
+| **Quality & CI/CD** | Jest, React Native Testing Library, ESLint, GitHub Actions, Release Please |
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/braian-ec-vidal)
+- [LinkedIn](https://www.linkedin.com/in/braian-ec-vidal)
